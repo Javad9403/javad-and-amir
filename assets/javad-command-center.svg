@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1b26"/>
+      <stop offset="100%" stop-color="#0f111a"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dcfff"/>
+      <stop offset="55%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+    <linearGradient id="mag" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#d782f2"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#bg)" stroke="url(#neon)" stroke-width="3.5"/>
+  <!-- Outer cyber hex ring -->
+  <circle cx="64" cy="64" r="36" fill="none" stroke="#24283b" stroke-width="7"/>
+  <path d="M 64 28 A 36 36 0 1 1 30 76" fill="none" stroke="url(#neon)" stroke-width="7" stroke-linecap="round"/>
+  <!-- Telemetry bars inside -->
+  <rect x="47" y="66" width="8" height="18" rx="4" fill="#7dcfff"/>
+  <rect x="60" y="50" width="8" height="34" rx="4" fill="#7aa2f7"/>
+  <rect x="73" y="58" width="8" height="26" rx="4" fill="url(#mag)"/>
+  <!-- Orbiting indicator dot -->
+  <circle cx="64" cy="28" r="5" fill="#7dcfff"/>
+</svg>

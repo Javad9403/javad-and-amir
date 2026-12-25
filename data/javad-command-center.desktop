@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Javad & Amir
+GenericName=Developer Ecosystem
+Comment=Javad & Amir for Linux — Collaborative Tokyo Night Developer Workspace
+Exec=__EXEC__
+Icon=javad-and-amir
+Terminal=false
+Categories=Development;
+Keywords=javad;amir;workspace;github;antigravity;api;notes;tasks;system;tokyo;
+StartupWMClass=dev.javad.CommandCenter
+StartupNotify=true

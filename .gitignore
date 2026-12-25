@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build & packaging outputs
+build/
+dist/
+
+# Local runtime data & secrets (never commit!)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env
+.env.*
+secrets.json
+secrets.yaml
+secrets.yml
+secrets.toml
+backups/
+app-backups/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
